@@ -19,7 +19,7 @@
 <g font-size="17" font-weight="700">
 <text x="58" y="126">public/ · Browser UI</text><text x="438" y="126">server.js · Express entry point</text><text x="818" y="126">config.js</text>
 <text x="58" y="283">routes/products.js</text><text x="348" y="283">routes/orders.js</text><text x="638" y="283">routes/customers.js</text><text x="928" y="283">routes/reports.js</text>
-<text x="58" y="488">Checkout calculations</text><text x="438" y="488">Order lifecycle</text><text x="818" y="488">Customer credit</text>
+<text x="58" y="488">Checkout calculations</text><text x="438" y="488">Customer credit</text><text x="818" y="488">Order lifecycle</text>
 <text x="58" y="668">Supporting modules</text><text x="438" y="668">lib/invoice.js · TICKET SCOPE</text><text x="818" y="668">lib/store.js → data/db.json</text>
 </g>
 <g font-size="14" fill="#c1d4e5">
@@ -31,8 +31,8 @@
 <text x="638" y="310">GET /customers</text><text x="638" y="337">POST /customers/:id/settle</text><text x="638" y="360">ledger.listCustomers()</text><text x="638" y="383">ledger.recordSettlement()</text>
 <text x="928" y="310">GET /reports/dashboard</text><text x="928" y="337">GET GST reconciliation</text><text x="928" y="360">POST /pricing/preview</text><text x="928" y="383">GET /admin/export</text>
 <text x="58" y="516">lib/pricing.js · computeTotals()</text><text x="58" y="540">5. coupons.calculateDiscount() → lib/coupons.js</text><text x="58" y="563">lib/tax.js · getRateForItem() · splitCgstSgst()</text><text x="58" y="587">Discount apportioned before per-line GST</text>
-<text x="438" y="516">lib/inventory.js · 7. reserve()</text><text x="438" y="540">lib/orders.js · 8. add() · get() · list() · cancel()</text><text x="438" y="563">lib/dates.js · today() · normalizeDateKey()</text><text x="438" y="587">lib/reports.js · summary and GST comparison</text>
-<text x="818" y="516">lib/ledger.js · findCustomer()</text><text x="818" y="540">6. chargeOrderToKhata() when applicable</text><text x="818" y="563">reverseOrderDebit() on cancellation</text><text x="818" y="587">Customer billing, settlements and balances</text>
+<text x="438" y="516">lib/ledger.js · findCustomer()</text><text x="438" y="540">6. chargeOrderToKhata() when applicable</text><text x="438" y="563">reverseOrderDebit() on cancellation</text><text x="438" y="587">Customer billing, settlements and balances</text>
+<text x="818" y="516">lib/inventory.js · 7. reserve()</text><text x="818" y="540">lib/orders.js · 8. add() · get() · list() · cancel()</text><text x="818" y="563">lib/dates.js · today() · normalizeDateKey()</text><text x="818" y="587">lib/reports.js · summary and GST comparison</text>
 <text x="58" y="697">lib/reports.js · getGstReconciliation()</text><text x="58" y="720">Calls invoice.computeInvoiceFigures()</text><text x="58" y="743">Compares computed vs stored tax and total</text>
 <text x="438" y="697">computeInvoiceFigures() · render()</text><text x="438" y="720">Fix: reuse pricing.computeTotals()</text><text x="438" y="743">Mint = ticket module; blue = existing modules</text>
 <text x="818" y="697">read() supplies an in-memory object</text><text x="818" y="720">9. appendAudit() → write() → HTTP 201</text><text x="818" y="743">Products · orders · customers · settlements</text>
